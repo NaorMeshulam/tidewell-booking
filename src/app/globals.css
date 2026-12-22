@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #17231f;
+  --color-sand: #f4efe8;
+  --color-teal: #1f4d45;
+  --color-teal-light: #2f7d6d;
+  --color-apricot: #f2a65a;
+  --font-display: var(--font-sora), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+body { background: var(--color-sand); color: var(--color-ink); font-family: var(--font-sans); }
+
+@keyframes pop { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
+.pop { animation: pop .35s cubic-bezier(.2,.7,.2,1) both; }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none; } }
