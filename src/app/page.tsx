@@ -64,7 +64,7 @@ export default function BookPage() {
       </section>
 
       <div className="mt-10 grid gap-8 lg:grid-cols-[1.5fr_1fr]">
-        <div className="space-y-8">
+        <div className="min-w-0 space-y-8">
           <section>
             <h2 className="mb-4 font-display text-xl font-semibold">1. Choose a treatment</h2>
             <div className="grid gap-3 sm:grid-cols-2">

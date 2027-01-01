@@ -97,12 +97,14 @@ export default function Admin() {
           <h2 className="font-display text-lg font-semibold">Bookings per day</h2>
           <div className="mt-6 flex h-48 items-end gap-2">
             {chart.map((c, i) => (
-              <div key={c.label} className="flex flex-1 flex-col items-center gap-2">
+              <div key={c.label} className="flex h-full flex-1 flex-col items-center justify-end gap-2">
                 <span className="text-xs font-semibold text-ink/60">{c.count}</span>
-                <div
-                  className={`w-full rounded-t-xl transition-all duration-700 ${i === 6 ? "bg-apricot" : i > 6 ? "bg-teal/30" : "bg-teal"}`}
-                  style={{ height: `${(c.count / max) * 100}%` }}
-                />
+                <div className="flex w-full flex-1 items-end">
+                  <div
+                    className={`w-full rounded-t-xl transition-all duration-700 ${i === 6 ? "bg-apricot" : i > 6 ? "bg-teal/30" : "bg-teal"}`}
+                    style={{ height: `${(c.count / max) * 100}%` }}
+                  />
+                </div>
                 <span className={`text-xs ${i === 6 ? "font-bold" : "text-ink/45"}`}>{c.label}</span>
               </div>
             ))}
